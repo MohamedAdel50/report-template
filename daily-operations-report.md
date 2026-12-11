@@ -82,8 +82,8 @@ _Anything you changed on purpose: a rule, a password, an update, a port, a repla
 
 _What the next shift needs to know. Write it for someone who was not here._
 
-- 
-- 
+-
+-
 
 **Handed over to:** ______________________  **Time:** __________
 
