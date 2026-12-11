@@ -1,5 +1,7 @@
 # Daily Operations Report Template
 
+[![CI](https://github.com/MohamedAdel50/report-template/actions/workflows/ci.yml/badge.svg)](https://github.com/MohamedAdel50/report-template/actions/workflows/ci.yml)
+
 A clean, empty template for the daily IT operations report, plus one filled example so the shape
 is obvious.
 
